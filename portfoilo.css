@@ -1,0 +1,82 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+@font-face {
+    font-family:"heading";
+    src: url("./Pacifico/Pacifico-Regular.ttf");
+}
+:root{
+    --back_color:#222b35;
+    --font_color:#efefef;
+}
+body{
+    background-color: var(--back_color);
+      height: 100vh;
+    width: 100vh;
+
+}
+nav{
+    /* background-color: red; */
+    width: 100vw;
+    height: 60px;
+    display: flex;
+  
+}
+.left{
+    /* background-color: aqua; */
+    width: 20%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    font-weight: bold;
+    font-family:heading;
+    color: var(--font_color);
+    letter-spacing: 4px;
+    
+}
+.left:hover{
+    color: rgb(101, 91, 91);
+    text-shadow: 1px 1px 3px white;
+}
+
+.middle{
+    flex-grow: 1;
+}
+.right{
+    /* background-color: aqua; */
+    width: 40%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    text-decoration: none;
+    text-transform: capitalize;
+    font-size: 17px;
+    font-weight:800;
+    padding: 0px 30px;
+    
+    
+}
+.right>div>a{
+    color: var(--font_color);
+    text-decoration: none;
+}
+.right>div>a:hover{
+    color: lime;
+}
+/* responsive nav bar starts here */
+
+@media screen and (max-width:1161px) {
+    .middle{
+        flex-grow: 0;
+        background-color: aqua;
+    }
+    .right{
+        align-items: center;
+    }
+    
+}
